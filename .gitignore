@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+.pnp/
+
+# next.js
+.next/
+out/
+
+# env (절대 커밋 금지)
+.env
+.env.local
+.env.*.local
+
+# prisma
+prisma/*.db
+prisma/*.db-journal
+
+# vercel
+.vercel/
+
+# ide
+.vscode/
+.idea/
+
+# os
+.DS_Store
+Thumbs.db
